@@ -1,0 +1,109 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+}
+
+html, body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #eeedf1;
+    background: linear-gradient(135deg, #71b7e6, #514857);
+    margin: 0;
+}
+
+.header {
+    padding: 32px 20px 10px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 0 6px; 
+    font-size: 24px; 
+    letter-spacing: 0.3px;
+}
+
+p {
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px; 
+    margin: 0 auto; 
+    padding: 24px 20px 60px;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 колонки */
+    gap: 16px;
+}
+
+.task {
+    background: linear-gradient(180deg, #4b526691, #7596c4);
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.task h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+}
+
+.task p.desc {
+    margin: 0 0 12px;
+    font-size: 14px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 8px 0;
+}
+
+input[type="text"],
+input[type="number"] {
+    background: #b2b3b6;
+    padding: 10px 12px;
+    border-radius: 10px;
+    outline: none;
+    min-width: 140px;
+}
+
+/* Прибираємо стрілки в input для Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+button {
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    border: none;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+.result {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #b2b3b6;
+    color: #64748b;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hw_27</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Basic JS</h1>
+        <p>Вводь дані, натискай <em>Обчислити</em> — і дивись відповідь під кожною задачею.</p>
+   </header>
+
+<main class="container">
+<section class="grid">
+
+ <article class="task" id="t1">
+      <h2>1. Кількість аргументів</h2>
+      <p class="desc">Введіть будь-які значення через кому</p>
+  <div class="row">
+     <input id="t1-input" type="text" placeholder="Наприклад 1,2,3"/>
+     <button data-run="t1">Обчислити</button>
+  </div>
+  <div class="result muted">Тут буде результат…</div>
+ </article>
+ <article class="task" id="t2">
+        <h2>2. Порівняння двох чисел</h2>
+        <div class="row">
+          <input id="t2-a" type="number" placeholder="Перше число"/>
+          <input id="t2-b" type="number" placeholder="Друге число"/>
+          <button data-run="t2">Обчислити</button>
+        </div>
+        <div class="result muted">Тут буде результат…</div>
+      </article>
+
+  <article class="task" id="t3">
+        <h2>3. Факторіал</h2>
+        <div class="row">
+          <input id="t3-n" type="number" placeholder="Введіть число"/>
+          <button data-run="t3">Обчислити</button>
+        </div>
+        <div class="result muted">Тут буде результат…</div>
+      </article>
+
+       <article class="task" id="t4">
+        <h2>4.Перетворення окремих цифр у число</h2>
+        <div class="row">
+          <input id="t4-a" type="number" min="0" max="9" placeholder="Цифра 1"/>
+          <input id="t4-b" type="number" min="0" max="9" placeholder="Цифра 2"/>
+          <input id="t4-c" type="number" min="0" max="9" placeholder="Цифра 3"/>
+          <button data-run="t4">Обчислити</button>
+        </div>
+        <div class="result muted">Тут буде результат…</div>
+      </article>
+
+      <article class="task" id="t5">
+        <h2>5. Площа прямокутника / квадрата</h2>
+        <div class="row">
+          <input id="t5-a" type="number" placeholder="Довжина"/>
+          <input id="t5-b" type="number" placeholder="Ширина (необов'язково)"/>
+          <button data-run="t5">Обчислити</button>
+        </div>
+        <div class="result muted">Тут буде результат…</div>
+      </article>
+
+      <article class="task" id="t6">
+        <h2>6. Досконале число</h2>
+        <div class="row">
+          <input id="t6-a" type="number" placeholder="Довжина"/>
+          <button data-run="t6">Обчислити</button>
+        </div>
+        <div class="result muted">Тут буде результат…</div>
+      </article>
+
+<script src="./js/main.js"></script>
+</body>
+</html>
